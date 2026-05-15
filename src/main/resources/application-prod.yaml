@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/gestion_scolaire
+    username: postgres
+    password: ${DBE_Password}
+  jpa:
+    hibernate:
+      ddl-auto: none

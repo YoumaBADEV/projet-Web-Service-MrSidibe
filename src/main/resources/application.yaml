@@ -1,0 +1,30 @@
+isepat:
+  administration:
+    directeur:
+      prenom: Moustapha
+      nom: Fall
+      contact:
+        email: mfall@isepat.edu.sn
+        tel: 768983423
+        adresse: yoff
+
+spring:
+  application:
+    name: GestionScolaire2
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: ${DBE_DATABASE_URL}
+    username: ${DBE_Username}
+    password: ${DBE_Password}
+  jpa:
+    hibernate:
+      ddl-auto: none
+  profiles:
+    active: mysql, dev
+logging:
+  level:
+    root: info
+    sql: warn
+    web: warn
+    sn:
+      edu: info
